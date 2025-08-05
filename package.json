@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "axe-core": "^4.10.3",
+    "cypress": "^14.5.3",
+    "cypress-axe": "^1.6.0",
+    "cypress-each": "^1.14.0",
+    "x2js": "^3.4.4",
+    "got": "^14.4.7",
+    "cypress-mochawesome-reporter": "^4.0.0"
+  }
+}
